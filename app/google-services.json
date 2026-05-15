@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899854921474",
+    "project_id": "device-streaming-27338100",
+    "storage_bucket": "device-streaming-27338100.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899854921474:android:f6dddf9e00de0c0ea95c1b",
+        "android_client_info": {
+          "package_name": "com.example.vidyarthibus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9oh4Hw37RC6Q6TWE4hDhXwwc0t7pGIsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
